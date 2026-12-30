@@ -1,1 +1,2 @@
-9 0.9
+10 0.10
+com.carlink.app 10100 1.1.0 79e6d885357dacb9a5fdfc63cd05a83a013007a308e3a01aa33b4c0b8adb2d1e https://github.com/F-e-n-y-x/CarLink/releases/download/v1.1.0/CarLink-1.1.0-armeabi-v7a.apk CarLink
